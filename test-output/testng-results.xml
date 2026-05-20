@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-05-14T15:09:09 IST" name="Default suite" finished-at="2026-05-14T15:09:28 IST" duration-ms="19096">
+    <groups>
+    </groups>
+    <test started-at="2026-05-14T15:09:09 IST" name="Default test" finished-at="2026-05-14T15:09:28 IST" duration-ms="19096">
+      <class name="schoolSearch.TestClass">
+        <test-method is-config="true" signature="setup()[pri:0, instance:schoolSearch.TestClass@3c41ed1d]" started-at="2026-05-14T15:09:09 IST" name="setup" finished-at="2026-05-14T15:09:20 IST" duration-ms="11369" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="testSearchAndFilterFunctionality()[pri:0, instance:schoolSearch.TestClass@3c41ed1d]" started-at="2026-05-14T15:09:20 IST" name="testSearchAndFilterFunctionality" finished-at="2026-05-14T15:09:23 IST" duration-ms="2795" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testSearchAndFilterFunctionality -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:schoolSearch.TestClass@3c41ed1d]" started-at="2026-05-14T15:09:23 IST" name="teardown" finished-at="2026-05-14T15:09:28 IST" duration-ms="4868" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+      </class> <!-- schoolSearch.TestClass -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
